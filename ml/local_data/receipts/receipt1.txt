@@ -1,0 +1,3 @@
+Store: Grocery Mart
+Date: 2026-06-10
+Total: $42.15

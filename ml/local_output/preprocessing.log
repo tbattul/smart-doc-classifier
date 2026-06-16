@@ -1,0 +1,92 @@
+2026-06-15 21:35:52,775 - DocumentPreprocessor - INFO - [<module>:583] - ================================================================================
+2026-06-15 21:35:52,775 - DocumentPreprocessor - INFO - [<module>:584] - Document Preprocessing Started
+2026-06-15 21:35:52,775 - DocumentPreprocessor - INFO - [<module>:585] - Input: ./local_data
+2026-06-15 21:35:52,775 - DocumentPreprocessor - INFO - [<module>:586] - Output: ./local_output
+2026-06-15 21:35:52,775 - DocumentPreprocessor - INFO - [<module>:587] - ================================================================================
+2026-06-15 21:35:52,775 - DocumentPreprocessor - INFO - [preprocess_documents:432] - ================================================================================
+2026-06-15 21:35:52,775 - DocumentPreprocessor - INFO - [preprocess_documents:433] - Starting Document Preprocessing for SageMaker Training
+2026-06-15 21:35:52,775 - DocumentPreprocessor - INFO - [preprocess_documents:434] - Input directory: ./local_data
+2026-06-15 21:35:52,775 - DocumentPreprocessor - INFO - [preprocess_documents:435] - Output directory: ./local_output
+2026-06-15 21:35:52,775 - DocumentPreprocessor - INFO - [preprocess_documents:436] - ================================================================================
+2026-06-15 21:35:52,775 - DocumentPreprocessor - INFO - [preprocess_documents:449] - Found 6 documents to process
+2026-06-15 21:35:52,777 - DocumentPreprocessor - DEBUG - [extract_text_file:225] - Reading text file: local_data/receipts/receipt2.txt
+2026-06-15 21:35:52,777 - DocumentPreprocessor - DEBUG - [extract_text_file:230] - Read 53 characters from text file
+2026-06-15 21:35:52,777 - DocumentPreprocessor - DEBUG - [process_document:376] - Processed file: local_data/receipts/receipt2.txt (52 chars)
+2026-06-15 21:35:52,777 - DocumentPreprocessor - INFO - [preprocess_documents:504] - ✓ Processed: receipt2.txt -> receipt2
+2026-06-15 21:35:52,777 - DocumentPreprocessor - DEBUG - [extract_text_file:225] - Reading text file: local_data/receipts/receipt1.txt
+2026-06-15 21:35:52,777 - DocumentPreprocessor - DEBUG - [extract_text_file:230] - Read 51 characters from text file
+2026-06-15 21:35:52,777 - DocumentPreprocessor - DEBUG - [process_document:376] - Processed file: local_data/receipts/receipt1.txt (50 chars)
+2026-06-15 21:35:52,777 - DocumentPreprocessor - INFO - [preprocess_documents:504] - ✓ Processed: receipt1.txt -> receipt1
+2026-06-15 21:35:52,777 - DocumentPreprocessor - DEBUG - [extract_text_file:225] - Reading text file: local_data/invoices/invoice1.txt
+2026-06-15 21:35:52,778 - DocumentPreprocessor - DEBUG - [extract_text_file:230] - Read 73 characters from text file
+2026-06-15 21:35:52,778 - DocumentPreprocessor - DEBUG - [process_document:376] - Processed file: local_data/invoices/invoice1.txt (72 chars)
+2026-06-15 21:35:52,778 - DocumentPreprocessor - INFO - [preprocess_documents:504] - ✓ Processed: invoice1.txt -> invoice1
+2026-06-15 21:35:52,778 - DocumentPreprocessor - DEBUG - [extract_text_file:225] - Reading text file: local_data/invoices/invoice2.txt
+2026-06-15 21:35:52,778 - DocumentPreprocessor - DEBUG - [extract_text_file:230] - Read 77 characters from text file
+2026-06-15 21:35:52,778 - DocumentPreprocessor - DEBUG - [process_document:376] - Processed file: local_data/invoices/invoice2.txt (76 chars)
+2026-06-15 21:35:52,778 - DocumentPreprocessor - INFO - [preprocess_documents:504] - ✓ Processed: invoice2.txt -> invoice2
+2026-06-15 21:35:52,778 - DocumentPreprocessor - DEBUG - [extract_text_file:225] - Reading text file: local_data/contracts/contract2.txt
+2026-06-15 21:35:52,778 - DocumentPreprocessor - DEBUG - [extract_text_file:230] - Read 62 characters from text file
+2026-06-15 21:35:52,778 - DocumentPreprocessor - DEBUG - [process_document:376] - Processed file: local_data/contracts/contract2.txt (61 chars)
+2026-06-15 21:35:52,778 - DocumentPreprocessor - INFO - [preprocess_documents:504] - ✓ Processed: contract2.txt -> contract2
+2026-06-15 21:35:52,778 - DocumentPreprocessor - DEBUG - [extract_text_file:225] - Reading text file: local_data/contracts/contract1.txt
+2026-06-15 21:35:52,779 - DocumentPreprocessor - DEBUG - [extract_text_file:230] - Read 66 characters from text file
+2026-06-15 21:35:52,779 - DocumentPreprocessor - DEBUG - [process_document:376] - Processed file: local_data/contracts/contract1.txt (65 chars)
+2026-06-15 21:35:52,779 - DocumentPreprocessor - INFO - [preprocess_documents:504] - ✓ Processed: contract1.txt -> contract1
+2026-06-15 21:35:52,779 - DocumentPreprocessor - INFO - [preprocess_documents:524] - ================================================================================
+2026-06-15 21:35:52,779 - DocumentPreprocessor - INFO - [preprocess_documents:525] - Preprocessing Complete
+2026-06-15 21:35:52,779 - DocumentPreprocessor - INFO - [preprocess_documents:526] - Successful: 6
+2026-06-15 21:35:52,779 - DocumentPreprocessor - INFO - [preprocess_documents:527] - Failed: 0
+2026-06-15 21:35:52,779 - DocumentPreprocessor - INFO - [preprocess_documents:528] - Skipped: 0
+2026-06-15 21:35:52,779 - DocumentPreprocessor - INFO - [preprocess_documents:529] - Total text length: 376 characters
+2026-06-15 21:35:52,779 - DocumentPreprocessor - INFO - [preprocess_documents:530] - Labels: {'receipt2': 1, 'receipt1': 1, 'invoice1': 1, 'invoice2': 1, 'contract2': 1, 'contract1': 1}
+2026-06-15 21:35:52,779 - DocumentPreprocessor - INFO - [preprocess_documents:531] - Output file: ./local_output/blazingtext.jsonl
+2026-06-15 21:35:52,779 - DocumentPreprocessor - INFO - [preprocess_documents:532] - Report file: ./local_output/preprocessing_report.json
+2026-06-15 21:35:52,779 - DocumentPreprocessor - INFO - [preprocess_documents:533] - ================================================================================
+2026-06-15 21:35:52,779 - DocumentPreprocessor - INFO - [<module>:597] - Preprocessing successful: 6 documents processed
+2026-06-15 21:37:10,711 - DocumentPreprocessor - INFO - [<module>:583] - ================================================================================
+2026-06-15 21:37:10,711 - DocumentPreprocessor - INFO - [<module>:584] - Document Preprocessing Started
+2026-06-15 21:37:10,711 - DocumentPreprocessor - INFO - [<module>:585] - Input: ./local_data
+2026-06-15 21:37:10,711 - DocumentPreprocessor - INFO - [<module>:586] - Output: ./local_output
+2026-06-15 21:37:10,711 - DocumentPreprocessor - INFO - [<module>:587] - ================================================================================
+2026-06-15 21:37:10,711 - DocumentPreprocessor - INFO - [preprocess_documents:432] - ================================================================================
+2026-06-15 21:37:10,711 - DocumentPreprocessor - INFO - [preprocess_documents:433] - Starting Document Preprocessing for SageMaker Training
+2026-06-15 21:37:10,711 - DocumentPreprocessor - INFO - [preprocess_documents:434] - Input directory: ./local_data
+2026-06-15 21:37:10,711 - DocumentPreprocessor - INFO - [preprocess_documents:435] - Output directory: ./local_output
+2026-06-15 21:37:10,711 - DocumentPreprocessor - INFO - [preprocess_documents:436] - ================================================================================
+2026-06-15 21:37:10,712 - DocumentPreprocessor - INFO - [preprocess_documents:449] - Found 6 documents to process
+2026-06-15 21:37:10,712 - DocumentPreprocessor - DEBUG - [extract_text_file:225] - Reading text file: local_data/receipts/receipt2.txt
+2026-06-15 21:37:10,712 - DocumentPreprocessor - DEBUG - [extract_text_file:230] - Read 53 characters from text file
+2026-06-15 21:37:10,713 - DocumentPreprocessor - DEBUG - [process_document:376] - Processed file: local_data/receipts/receipt2.txt (52 chars)
+2026-06-15 21:37:10,713 - DocumentPreprocessor - INFO - [preprocess_documents:504] - ✓ Processed: receipt2.txt -> receipt2
+2026-06-15 21:37:10,713 - DocumentPreprocessor - DEBUG - [extract_text_file:225] - Reading text file: local_data/receipts/receipt1.txt
+2026-06-15 21:37:10,713 - DocumentPreprocessor - DEBUG - [extract_text_file:230] - Read 51 characters from text file
+2026-06-15 21:37:10,713 - DocumentPreprocessor - DEBUG - [process_document:376] - Processed file: local_data/receipts/receipt1.txt (50 chars)
+2026-06-15 21:37:10,713 - DocumentPreprocessor - INFO - [preprocess_documents:504] - ✓ Processed: receipt1.txt -> receipt1
+2026-06-15 21:37:10,713 - DocumentPreprocessor - DEBUG - [extract_text_file:225] - Reading text file: local_data/invoices/invoice1.txt
+2026-06-15 21:37:10,713 - DocumentPreprocessor - DEBUG - [extract_text_file:230] - Read 73 characters from text file
+2026-06-15 21:37:10,713 - DocumentPreprocessor - DEBUG - [process_document:376] - Processed file: local_data/invoices/invoice1.txt (72 chars)
+2026-06-15 21:37:10,713 - DocumentPreprocessor - INFO - [preprocess_documents:504] - ✓ Processed: invoice1.txt -> invoice1
+2026-06-15 21:37:10,713 - DocumentPreprocessor - DEBUG - [extract_text_file:225] - Reading text file: local_data/invoices/invoice2.txt
+2026-06-15 21:37:10,714 - DocumentPreprocessor - DEBUG - [extract_text_file:230] - Read 77 characters from text file
+2026-06-15 21:37:10,714 - DocumentPreprocessor - DEBUG - [process_document:376] - Processed file: local_data/invoices/invoice2.txt (76 chars)
+2026-06-15 21:37:10,714 - DocumentPreprocessor - INFO - [preprocess_documents:504] - ✓ Processed: invoice2.txt -> invoice2
+2026-06-15 21:37:10,714 - DocumentPreprocessor - DEBUG - [extract_text_file:225] - Reading text file: local_data/contracts/contract2.txt
+2026-06-15 21:37:10,714 - DocumentPreprocessor - DEBUG - [extract_text_file:230] - Read 62 characters from text file
+2026-06-15 21:37:10,714 - DocumentPreprocessor - DEBUG - [process_document:376] - Processed file: local_data/contracts/contract2.txt (61 chars)
+2026-06-15 21:37:10,714 - DocumentPreprocessor - INFO - [preprocess_documents:504] - ✓ Processed: contract2.txt -> contract2
+2026-06-15 21:37:10,714 - DocumentPreprocessor - DEBUG - [extract_text_file:225] - Reading text file: local_data/contracts/contract1.txt
+2026-06-15 21:37:10,714 - DocumentPreprocessor - DEBUG - [extract_text_file:230] - Read 66 characters from text file
+2026-06-15 21:37:10,714 - DocumentPreprocessor - DEBUG - [process_document:376] - Processed file: local_data/contracts/contract1.txt (65 chars)
+2026-06-15 21:37:10,714 - DocumentPreprocessor - INFO - [preprocess_documents:504] - ✓ Processed: contract1.txt -> contract1
+2026-06-15 21:37:10,715 - DocumentPreprocessor - INFO - [preprocess_documents:524] - ================================================================================
+2026-06-15 21:37:10,715 - DocumentPreprocessor - INFO - [preprocess_documents:525] - Preprocessing Complete
+2026-06-15 21:37:10,715 - DocumentPreprocessor - INFO - [preprocess_documents:526] - Successful: 6
+2026-06-15 21:37:10,715 - DocumentPreprocessor - INFO - [preprocess_documents:527] - Failed: 0
+2026-06-15 21:37:10,715 - DocumentPreprocessor - INFO - [preprocess_documents:528] - Skipped: 0
+2026-06-15 21:37:10,715 - DocumentPreprocessor - INFO - [preprocess_documents:529] - Total text length: 376 characters
+2026-06-15 21:37:10,715 - DocumentPreprocessor - INFO - [preprocess_documents:530] - Labels: {'receipt2': 1, 'receipt1': 1, 'invoice1': 1, 'invoice2': 1, 'contract2': 1, 'contract1': 1}
+2026-06-15 21:37:10,715 - DocumentPreprocessor - INFO - [preprocess_documents:531] - Output file: ./local_output/blazingtext.jsonl
+2026-06-15 21:37:10,715 - DocumentPreprocessor - INFO - [preprocess_documents:532] - Report file: ./local_output/preprocessing_report.json
+2026-06-15 21:37:10,715 - DocumentPreprocessor - INFO - [preprocess_documents:533] - ================================================================================
+2026-06-15 21:37:10,715 - DocumentPreprocessor - INFO - [<module>:597] - Preprocessing successful: 6 documents processed

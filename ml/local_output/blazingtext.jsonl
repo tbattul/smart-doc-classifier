@@ -1,0 +1,6 @@
+__label__receipt2 store: tech supplies date: 2026-06-11 total: $128.99
+__label__receipt1 store: grocery mart date: 2026-06-10 total: $42.15
+__label__invoice1 invoice #1001 customer: acme corp amount due: $1250 due date: 2026-07-01
+__label__invoice2 invoice #1002 customer: blue river llc amount due: $780 due date: 2026-07-05
+__label__contract2 employment contract employee: john doe start date: 2026-08-01
+__label__contract1 service agreement parties: alpha inc and beta llc term: 12 months

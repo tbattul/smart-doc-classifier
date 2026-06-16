@@ -1,0 +1,4 @@
+Invoice #1001
+Customer: Acme Corp
+Amount Due: $1250
+Due Date: 2026-07-01

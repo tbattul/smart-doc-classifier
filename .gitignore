@@ -1,0 +1,17 @@
+.venv/
+venv/
+ml_env/
+__pycache__/
+*.pyc
+
+.env
+.env.*
+
+.DS_Store
+
+.aws/
+
+*.pkl
+*.joblib
+*.pt
+*.pth

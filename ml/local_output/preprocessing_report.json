@@ -1,0 +1,50 @@
+{
+  "total_documents": 6,
+  "successful": 6,
+  "failed": 0,
+  "skipped": 0,
+  "total_text_length": 376,
+  "labels_distribution": {
+    "receipt2": 1,
+    "receipt1": 1,
+    "invoice1": 1,
+    "invoice2": 1,
+    "contract2": 1,
+    "contract1": 1
+  },
+  "processed_files": [
+    {
+      "file": "receipt2.txt",
+      "label": "receipt2",
+      "text_length": 52
+    },
+    {
+      "file": "receipt1.txt",
+      "label": "receipt1",
+      "text_length": 50
+    },
+    {
+      "file": "invoice1.txt",
+      "label": "invoice1",
+      "text_length": 72
+    },
+    {
+      "file": "invoice2.txt",
+      "label": "invoice2",
+      "text_length": 76
+    },
+    {
+      "file": "contract2.txt",
+      "label": "contract2",
+      "text_length": 61
+    },
+    {
+      "file": "contract1.txt",
+      "label": "contract1",
+      "text_length": 65
+    }
+  ],
+  "failed_files": [],
+  "start_time": "2026-06-15T21:37:10.712427",
+  "end_time": "2026-06-15T21:37:10.714956"
+}
